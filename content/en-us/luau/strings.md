@@ -1,5 +1,5 @@
 ---
-title: Strings
+title: THE HORROR REALM
 description: A sequence of characters, such as letters, numbers, and symbols.
 ---
 
